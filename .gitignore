@@ -1,0 +1,19 @@
+
+# Virtual environment
+venv313/
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/

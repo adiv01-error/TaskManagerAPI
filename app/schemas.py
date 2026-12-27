@@ -1,0 +1,10 @@
+from pydantic import BaseModel
+
+class TaskCreate(BaseModel):
+    id : int
+    title : str
+    description : str
+    status: str = "pending"
+    priority : str = "medium"
+
+
